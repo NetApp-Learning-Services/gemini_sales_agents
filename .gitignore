@@ -1,0 +1,10 @@
+Lib/
+Scripts/
+Include/
+.adk/
+sales_intelligence_agent/.adk/
+sales_intelligence_agent/outputs
+sales_intelligence_agent/.env
+sales_intelligence_agent/__pycache__
+.env
+pyvenv.cfg
